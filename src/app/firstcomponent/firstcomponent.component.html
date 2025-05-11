@@ -1,0 +1,24 @@
+
+<h2>Weather Forecast</h2>
+<table border="1" cellspacing="0" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Temperature (°C)</th>
+      <th>Temperature (°F)</th>
+      <th>Summary</th>
+    </tr>
+  </thead>
+  <tbody >
+
+    @for (item of weatherData; track item.name) {
+        <tr>
+            <td>{{ item.date }}</td>
+            <td>{{ item.temperatureC }}</td>
+        <td>{{ item.temperatureF }}</td>
+        <td>{{ item.summary }}</td>
+    </tr>
+    }
+    
+  </tbody>
+</table>

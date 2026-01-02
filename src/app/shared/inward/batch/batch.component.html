@@ -1,0 +1,9 @@
+<div class="batch">
+  <h2>Create Batch</h2>
+  <app-textbox [config]="batchNumberConfig" [(value)]="batchNumber"></app-textbox>
+  <app-textbox [config]="batchQuantityConfig" [(value)]="batchQuantity"></app-textbox>
+  <button (click)="add()">Add</button>
+
+  <h3>Added Batches</h3>
+  <app-grid [config]="gridConfig"></app-grid>
+</div>

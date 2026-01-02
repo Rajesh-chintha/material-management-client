@@ -1,0 +1,16 @@
+<div class="dropdown">
+  <label>{{ config.label }}</label>
+  <div class="dropdown-container" (click)="toggleDropdown()">
+    <div class="selected">{{ getSelectedLabel() }}</div>
+    <div class="arrow">{{ isOpen ? '▲' : '▼' }}</div>
+  </div>
+  @if (isOpen) {
+    <ul class="options">
+    @for (item of dropdownList; track $index) {
+        <li (click)="selectOption(item)" [class.selected]="item.value === selectedValue">
+            {{ item.label }}
+        </li>
+    }
+    </ul>
+  }
+</div>

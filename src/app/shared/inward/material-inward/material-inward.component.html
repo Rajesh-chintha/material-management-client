@@ -1,0 +1,6 @@
+<div class="material-inward">
+  <h2>Material Inward</h2>
+  <app-dropdown [config]="materialConfig" [dropdownList]="materials" (selectionChange)="onSelectMaterial($event)"></app-dropdown>
+  <app-textbox [config]="quantityConfig" [(value)]="quantity"></app-textbox>
+  <button (click)="save()">Save</button>
+</div>

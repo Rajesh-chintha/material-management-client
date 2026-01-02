@@ -1,0 +1,4 @@
+<div class="textbox">
+  <label *ngIf="config.label">{{ config.label }}</label>
+  <input type="text" [value]="value" (input)="onInputChange($event)" [placeholder]="config.placeholder" [required]="config.isMandatory">
+</div>
